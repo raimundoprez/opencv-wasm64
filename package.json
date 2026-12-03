@@ -1,0 +1,39 @@
+{
+  "name": "opencv-wasm64",
+  "version": "5.1.0",
+  "description": "OpenCV compiled to WebAssembly 64-bit (Memory64 + SIMD, single-file) with TypeScript definitions.",
+  "type": "module",
+  "main": "./dist/opencv_js.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/opencv_js.js",
+      "default": "./dist/opencv_js.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raimundoprez/opencv-wasm64.git"
+  },
+  "keywords": [
+    "opencv",
+    "wasm",
+    "wasm64",
+    "memory64",
+    "simd",
+    "computer-vision",
+    "javascript",
+    "typescript"
+  ],
+  "author": "Raimundo",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/raimundoprez/opencv-wasm64/issues"
+  },
+  "homepage": "https://github.com/raimundoprez/opencv-wasm64#readme"
+}
